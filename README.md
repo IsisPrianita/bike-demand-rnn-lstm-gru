@@ -1,11 +1,4 @@
 # Hourly Bike Demand Forecasting with SimpleRNN, LSTM, and GRU
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<username>/bike-demand-rnn-lstm-gru/blob/main/notebooks/bike_demand_rnn_lstm_gru.ipynb)
-
-Tugas *RNN and LSTM Practice*: menerapkan RNN/LSTM pada kasus nyata, yaitu memprediksi jumlah penyewaan sepeda per jam.
-
-**Penulis:** [Nama Anda] · **Mata kuliah:** [Nama mata kuliah] · **Tahun:** 2026
-
 ## Daftar Isi
 1. [Introduction](#1-introduction)
 2. [Case Description](#2-case-description)
